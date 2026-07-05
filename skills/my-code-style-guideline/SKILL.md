@@ -4,7 +4,7 @@ description: 常に私がコードを書くときに意識しているコード�
 license: MIT
 metadata:
   author: ishiyama0530
-  version: "0.0.1"
+  version: "0.0.2"
 ---
 
 # 共通コードスタイル
