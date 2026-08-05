@@ -53,3 +53,4 @@ metadata:
 ## TypeScript
 - Omitはなるべく使わない。
 - interfaceはなるべく使わず、typeを使用する。
+- トップレベルの関数定義は匿名関数でなく、function宣言を使用する。
