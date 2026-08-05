@@ -45,12 +45,9 @@ metadata:
 1つのメソッドが処理の起点となり、各処理を直接呼び出す構造を優先する。
 例外のスローとロギングは起点となるメソッド（A）で一元的に処理する。B, C, Dでは例外を投げず、Aに結果を返す。
 
-## 変数宣言・関数宣言
-- immutableにできる箇所は全てimmutableに定義する。readonly, const, finalなどのキーワードを使用する。
-- 匿名関数は使用せずfunction宣言を使用する
-- ファイル内でexport関数→非export関数の順番に定義する、クラスの場合はpublic→privateの順番で定義する。
-
 ## TypeScript
+- immutableにできる箇所は全てimmutableに定義する。readonly, const, finalなどのキーワードを使用する。
+- トップレベルの関数定義は匿名関数でなく、function宣言を使用する。
+- ファイル内でexport関数→非export関数の順番に定義する、クラスの場合はpublic→privateの順番で定義する。
 - Omitはなるべく使わない。
 - interfaceはなるべく使わず、typeを使用する。
-- トップレベルの関数定義は匿名関数でなく、function宣言を使用する。
