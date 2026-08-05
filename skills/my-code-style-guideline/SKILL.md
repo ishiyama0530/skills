@@ -4,7 +4,7 @@ description: 常に私がコードを書くときに意識しているコード�
 license: MIT
 metadata:
   author: ishiyama0530
-  version: "0.0.2"
+  version: "0.0.3"
 ---
 
 # 共通コードスタイル
@@ -49,3 +49,7 @@ metadata:
 - immutableにできる箇所は全てimmutableに定義する。readonly, const, finalなどのキーワードを使用する。
 - 匿名関数は使用せずfunction宣言を使用する
 - ファイル内でexport関数→非export関数の順番に定義する、クラスの場合はpublic→privateの順番で定義する。
+
+## TypeScript
+- Omitはなるべく使わない。
+- interfaceはなるべく使わず、typeを使用する。
