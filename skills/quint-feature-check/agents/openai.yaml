@@ -1,0 +1,6 @@
+interface:
+  display_name: "Quintで機能を検証"
+  short_description: "操作順や非同期処理をQuintで探索し、生成した系列を実装で追試する"
+  default_prompt: "$quint-feature-check を使って、指定した機能をQuintで検証してください。"
+policy:
+  allow_implicit_invocation: true
